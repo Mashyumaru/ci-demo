@@ -1,0 +1,8 @@
+/mnt/c/Users/Mash/Documents/cours/CICD/ci-demo/src/main/java/com/example/cidemo/model/Product.java
+/mnt/c/Users/Mash/Documents/cours/CICD/ci-demo/src/main/java/com/example/cidemo/service/ProductServiceImpl.java
+/mnt/c/Users/Mash/Documents/cours/CICD/ci-demo/src/main/java/com/example/cidemo/exception/ProductNotFoundException.java
+/mnt/c/Users/Mash/Documents/cours/CICD/ci-demo/src/main/java/com/example/cidemo/CiDemoApplication.java
+/mnt/c/Users/Mash/Documents/cours/CICD/ci-demo/src/main/java/com/example/cidemo/repository/ProductRepository.java
+/mnt/c/Users/Mash/Documents/cours/CICD/ci-demo/src/main/java/com/example/cidemo/service/ProductService.java
+/mnt/c/Users/Mash/Documents/cours/CICD/ci-demo/src/main/java/com/example/cidemo/controller/ProductController.java
+/mnt/c/Users/Mash/Documents/cours/CICD/ci-demo/src/main/java/com/example/cidemo/exception/GlobalExceptionHandler.java
